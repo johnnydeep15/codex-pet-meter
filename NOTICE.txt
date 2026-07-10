@@ -1,0 +1,7 @@
+Codex Pet Meter 1.0.0
+Copyright (c) 2026 Yianni Tsafonias Studios. All rights reserved.
+
+Designed and published by Yianni Tsafonias Studios.
+
+This is an independent utility and is not affiliated with or endorsed by OpenAI.
+Codex and OpenAI are trademarks of OpenAI.

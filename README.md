@@ -25,7 +25,16 @@ This displays Codex subscription usage. It does not display OpenAI API billing o
 3. Open the app. The meter appears in the menu bar.
 4. Turn on **Launch at Login** from the meter menu if desired.
 
-The unsigned beta build may require right-clicking the app and choosing **Open** the first time. A Developer ID-signed and notarized release will open normally.
+### If macOS says "Not Opened"
+
+This beta is not Apple-notarized yet. After attempting to open it:
+
+1. Click **Done** on the warning.
+2. Open **System Settings > Privacy & Security**.
+3. Scroll to Security and click **Open Anyway** beside Codex Pet Meter.
+4. Confirm by clicking **Open**.
+
+macOS saves that approval, so future launches work normally. A future Developer ID-signed and notarized release will not require this step.
 
 ## Privacy
 

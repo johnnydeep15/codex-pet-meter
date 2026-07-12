@@ -1,6 +1,6 @@
 # Codex Pet Meter 1.0.0
 
-The first public beta from **Yianni Tsafonias Studios** keeps your current Codex allowance visible in the Mac menu bar. It reads the same signed-in usage windows used by the Codex app and refreshes every minute.
+The first public release from **Yianni Tsafonias Studios** keeps your current Codex allowance visible in the Mac menu bar. It reads the same signed-in usage windows used by the Codex app and refreshes every minute.
 
 ## Included
 
@@ -12,6 +12,10 @@ The first public beta from **Yianni Tsafonias Studios** keeps your current Codex
 - No API key, account setup, analytics, or external server
 - Original Codex Pet Meter mascot icon
 
-## Known limitation
+## Apple verified
 
-This beta depends on the local interface included with the Codex Mac app. A future Codex update may require an app update.
+This build is signed with an Apple Developer ID certificate, notarized by Apple, and includes a stapled notarization ticket.
+
+## Compatibility
+
+The app depends on the local interface included with the Codex Mac app. A future Codex update may require an app update.
